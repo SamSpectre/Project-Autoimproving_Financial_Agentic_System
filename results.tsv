@@ -1,0 +1,7 @@
+experiment_id	decision	old_score	new_score	file_modified	description
+000	baseline	0.000000	0.723506	-	Baseline evaluation across 13 companies (extraction: 0.4619, analysis: 0.9038, efficiency: 0.9965)
+001	discard	0.723506	0.711908	extractor.md	Added unit_conversion and field_extraction_guide sections for balance sheet fields - hurt extraction (0.4516) and analysis (0.8846)
+002	keep	0.723506	0.726965	extractor.md	Enhanced unit conversion rule with explicit millions/thousands multiplier guidance and concrete example - improved extraction (0.4696)
+003	discard	0.726965	0.724948	extractor.md	Added balance sheet field-finding guidance with sector-specific label mappings for total_assets, total_liabilities, long_term_debt, cash_and_equivalents - extraction improved (0.4803) but analysis dropped (0.8846)
+004	discard	0.726965	0.682071	extractor.md	Added concise balance sheet extraction guidance (find consolidated balance sheet, use consolidated totals, key labels for 4 fields, fallback to narrative) - both extraction (0.4448) and analysis (0.8077) regressed
+005	keep	0.726965	0.734032	analyst.md	Fixed analyst input_format to match actual extractor output schema (added cost_of_revenue, gross_profit, operating_income, total_assets, total_liabilities, cash_and_equivalents; renamed total_debt->long_term_debt, earnings_per_share->eps_diluted) - analysis quality improved (0.9038->0.9231)
